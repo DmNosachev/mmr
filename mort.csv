@@ -1,0 +1,545 @@
+"Notes","Residence State","Residence State Code","Year","Year Code",Deaths,Population,Crude Rate,Crude Rate Lower 95% Confidence Interval,Crude Rate Upper 95% Confidence Interval,Crude Rate Standard Error
+,"Alabama","01","2018","2018",30,4887871,0.6,0.4,0.9,0.1
+,"Alabama","01","2019","2019",43,4903185,0.9,0.6,1.2,0.1
+,"Alabama","01","2020","2020",22,4921532,0.4,0.3,0.7,0.1
+,"Alabama","01","2021","2021",35,5039877,0.7,0.5,1.0,0.1
+,"Alabama","01","2022","2022",16,5074296,0.3,0.2,0.5,0.1
+,"Alabama","01","2023","2023",12,5108468,0.2,0.1,0.4,0.1
+,"Alabama","01","2024","2024",Suppressed,5157699,Suppressed,Suppressed,Suppressed,Suppressed
+,"Alabama","01","2025 (provisional)","2025",18,5157699,0.3,0.2,0.6,0.1
+,"Alabama","01","2026 (provisional and partial)","2026",Suppressed,5157699,Suppressed,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2018","2018",Suppressed,737438,Suppressed,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2019","2019",Suppressed,731545,Suppressed,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2020","2020",0,731158,0.0,0.0,0.0,0.0
+,"Alaska","02","2021","2021",Suppressed,732673,Suppressed,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2022","2022",Suppressed,733583,Suppressed,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2023","2023",Suppressed,733406,Suppressed,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2024","2024",Suppressed,740133,Suppressed,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2025 (provisional)","2025",Suppressed,740133,Suppressed,Suppressed,Suppressed,Suppressed
+,"Alaska","02","2026 (provisional and partial)","2026",0,740133,0.0,0.0,0.0,0.0
+,"Arizona","04","2018","2018",27,7171646,0.4,0.2,0.5,0.1
+,"Arizona","04","2019","2019",38,7278717,0.5,0.4,0.7,0.1
+,"Arizona","04","2020","2020",30,7421401,0.4,0.3,0.6,0.1
+,"Arizona","04","2021","2021",32,7276316,0.4,0.3,0.6,0.1
+,"Arizona","04","2022","2022",19,7359197,0.3,0.2,0.4,0.1
+,"Arizona","04","2023","2023",20,7431344,0.3,0.2,0.4,0.1
+,"Arizona","04","2024","2024",13,7582384,0.2,0.1,0.3,0.0
+,"Arizona","04","2025 (provisional)","2025",21,7582384,0.3,0.2,0.4,0.1
+,"Arizona","04","2026 (provisional and partial)","2026",Suppressed,7582384,Suppressed,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2018","2018",22,3013825,0.7,0.5,1.1,0.2
+,"Arkansas","05","2019","2019",15,3017804,0.5,0.3,0.8,0.1
+,"Arkansas","05","2020","2020",16,3030522,0.5,0.3,0.9,0.1
+,"Arkansas","05","2021","2021",19,3025891,0.6,0.4,1.0,0.1
+,"Arkansas","05","2022","2022",Suppressed,3045637,Suppressed,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2023","2023",11,3067732,0.4,0.2,0.6,0.1
+,"Arkansas","05","2024","2024",Suppressed,3088354,Suppressed,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2025 (provisional)","2025",Suppressed,3088354,Suppressed,Suppressed,Suppressed,Suppressed
+,"Arkansas","05","2026 (provisional and partial)","2026",0,3088354,0.0,0.0,0.0,0.0
+,"California","06","2018","2018",65,39557045,0.2,0.1,0.2,0.0
+,"California","06","2019","2019",78,39512223,0.2,0.2,0.2,0.0
+,"California","06","2020","2020",36,39368078,0.1,0.1,0.1,0.0
+,"California","06","2021","2021",48,39237836,0.1,0.1,0.2,0.0
+,"California","06","2022","2022",53,39029342,0.1,0.1,0.2,0.0
+,"California","06","2023","2023",41,38965193,0.1,0.1,0.1,0.0
+,"California","06","2024","2024",64,39431263,0.2,0.1,0.2,0.0
+,"California","06","2025 (provisional)","2025",36,39431263,0.1,0.1,0.1,0.0
+,"California","06","2026 (provisional and partial)","2026",10,39431263,0.0,0.0,0.0,0.0
+,"Colorado","08","2018","2018",21,5695564,0.4,0.2,0.6,0.1
+,"Colorado","08","2019","2019",16,5758736,0.3,0.2,0.5,0.1
+,"Colorado","08","2020","2020",10,5807719,0.2,0.1,0.3,0.1
+,"Colorado","08","2021","2021",11,5812069,0.2,0.1,0.3,0.1
+,"Colorado","08","2022","2022",14,5839926,0.2,0.1,0.4,0.1
+,"Colorado","08","2023","2023",Suppressed,5877610,Suppressed,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2024","2024",10,5957493,0.2,0.1,0.3,0.1
+,"Colorado","08","2025 (provisional)","2025",Suppressed,5957493,Suppressed,Suppressed,Suppressed,Suppressed
+,"Colorado","08","2026 (provisional and partial)","2026",Suppressed,5957493,Suppressed,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2018","2018",12,3572665,0.3,0.2,0.6,0.1
+,"Connecticut","09","2019","2019",Suppressed,3565287,Suppressed,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2020","2020",Suppressed,3557006,Suppressed,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2021","2021",Suppressed,3605597,Suppressed,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2022","2022",Suppressed,3626205,Suppressed,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2023","2023",Suppressed,3617176,Suppressed,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2024","2024",Suppressed,3675069,Suppressed,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2025 (provisional)","2025",Suppressed,3675069,Suppressed,Suppressed,Suppressed,Suppressed
+,"Connecticut","09","2026 (provisional and partial)","2026",Suppressed,3675069,Suppressed,Suppressed,Suppressed,Suppressed
+,"Delaware","10","2018","2018",Suppressed,967171,Suppressed,Suppressed,Suppressed,Suppressed
+,"Delaware","10","2019","2019",Suppressed,973764,Suppressed,Suppressed,Suppressed,Suppressed
+,"Delaware","10","2020","2020",Suppressed,986809,Suppressed,Suppressed,Suppressed,Suppressed
+,"Delaware","10","2021","2021",Suppressed,1003384,Suppressed,Suppressed,Suppressed,Suppressed
+,"Delaware","10","2022","2022",Suppressed,1018396,Suppressed,Suppressed,Suppressed,Suppressed
+,"Delaware","10","2023","2023",0,1031890,0.0,0.0,0.0,0.0
+,"Delaware","10","2024","2024",0,1051917,0.0,0.0,0.0,0.0
+,"Delaware","10","2025 (provisional)","2025",0,1051917,0.0,0.0,0.0,0.0
+,"Delaware","10","2026 (provisional and partial)","2026",Suppressed,1051917,Suppressed,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2018","2018",Suppressed,702455,Suppressed,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2019","2019",Suppressed,705749,Suppressed,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2020","2020",Suppressed,712816,Suppressed,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2021","2021",Suppressed,670050,Suppressed,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2022","2022",Suppressed,671803,Suppressed,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2023","2023",Suppressed,678972,Suppressed,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2024","2024",Suppressed,702250,Suppressed,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2025 (provisional)","2025",Suppressed,702250,Suppressed,Suppressed,Suppressed,Suppressed
+,"District of Columbia","11","2026 (provisional and partial)","2026",0,702250,0.0,0.0,0.0,0.0
+,"Florida","12","2018","2018",75,21299325,0.4,0.3,0.4,0.0
+,"Florida","12","2019","2019",89,21477737,0.4,0.3,0.5,0.0
+,"Florida","12","2020","2020",48,21733312,0.2,0.2,0.3,0.0
+,"Florida","12","2021","2021",91,21781128,0.4,0.3,0.5,0.0
+,"Florida","12","2022","2022",36,22244823,0.2,0.1,0.2,0.0
+,"Florida","12","2023","2023",42,22610726,0.2,0.1,0.3,0.0
+,"Florida","12","2024","2024",40,23372215,0.2,0.1,0.2,0.0
+,"Florida","12","2025 (provisional)","2025",38,23372215,0.2,0.1,0.2,0.0
+,"Florida","12","2026 (provisional and partial)","2026",Suppressed,23372215,Suppressed,Suppressed,Suppressed,Suppressed
+,"Georgia","13","2018","2018",80,10519475,0.8,0.6,0.9,0.1
+,"Georgia","13","2019","2019",76,10617423,0.7,0.6,0.9,0.1
+,"Georgia","13","2020","2020",32,10710017,0.3,0.2,0.4,0.1
+,"Georgia","13","2021","2021",63,10799566,0.6,0.4,0.7,0.1
+,"Georgia","13","2022","2022",36,10912876,0.3,0.2,0.5,0.1
+,"Georgia","13","2023","2023",28,11029227,0.3,0.2,0.4,0.0
+,"Georgia","13","2024","2024",33,11180878,0.3,0.2,0.4,0.1
+,"Georgia","13","2025 (provisional)","2025",34,11180878,0.3,0.2,0.4,0.1
+,"Georgia","13","2026 (provisional and partial)","2026",Suppressed,11180878,Suppressed,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2018","2018",Suppressed,1420491,Suppressed,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2019","2019",Suppressed,1415872,Suppressed,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2020","2020",Suppressed,1407006,Suppressed,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2021","2021",Suppressed,1441553,Suppressed,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2022","2022",Suppressed,1440196,Suppressed,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2023","2023",Suppressed,1435138,Suppressed,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2024","2024",Suppressed,1446146,Suppressed,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2025 (provisional)","2025",Suppressed,1446146,Suppressed,Suppressed,Suppressed,Suppressed
+,"Hawaii","15","2026 (provisional and partial)","2026",0,1446146,0.0,0.0,0.0,0.0
+,"Idaho","16","2018","2018",Suppressed,1754208,Suppressed,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2019","2019",Suppressed,1787065,Suppressed,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2020","2020",Suppressed,1826913,Suppressed,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2021","2021",Suppressed,1900923,Suppressed,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2022","2022",Suppressed,1939033,Suppressed,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2023","2023",Suppressed,1964726,Suppressed,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2024","2024",Suppressed,2001619,Suppressed,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2025 (provisional)","2025",Suppressed,2001619,Suppressed,Suppressed,Suppressed,Suppressed
+,"Idaho","16","2026 (provisional and partial)","2026",Suppressed,2001619,Suppressed,Suppressed,Suppressed,Suppressed
+,"Illinois","17","2018","2018",25,12741080,0.2,0.1,0.3,0.0
+,"Illinois","17","2019","2019",32,12671821,0.3,0.2,0.4,0.0
+,"Illinois","17","2020","2020",27,12587530,0.2,0.1,0.3,0.0
+,"Illinois","17","2021","2021",42,12671469,0.3,0.2,0.4,0.1
+,"Illinois","17","2022","2022",28,12582032,0.2,0.1,0.3,0.0
+,"Illinois","17","2023","2023",23,12549689,0.2,0.1,0.3,0.0
+,"Illinois","17","2024","2024",18,12710158,0.1,0.1,0.2,0.0
+,"Illinois","17","2025 (provisional)","2025",19,12710158,0.1,0.1,0.2,0.0
+,"Illinois","17","2026 (provisional and partial)","2026",Suppressed,12710158,Suppressed,Suppressed,Suppressed,Suppressed
+,"Indiana","18","2018","2018",39,6691878,0.6,0.4,0.8,0.1
+,"Indiana","18","2019","2019",37,6732219,0.5,0.4,0.8,0.1
+,"Indiana","18","2020","2020",25,6754953,0.4,0.2,0.5,0.1
+,"Indiana","18","2021","2021",33,6805985,0.5,0.3,0.7,0.1
+,"Indiana","18","2022","2022",25,6833037,0.4,0.2,0.5,0.1
+,"Indiana","18","2023","2023",21,6862199,0.3,0.2,0.5,0.1
+,"Indiana","18","2024","2024",17,6924275,0.2,0.1,0.4,0.1
+,"Indiana","18","2025 (provisional)","2025",17,6924275,0.2,0.1,0.4,0.1
+,"Indiana","18","2026 (provisional and partial)","2026",Suppressed,6924275,Suppressed,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2018","2018",10,3156145,0.3,0.2,0.6,0.1
+,"Iowa","19","2019","2019",Suppressed,3155070,Suppressed,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2020","2020",Suppressed,3163561,Suppressed,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2021","2021",16,3193079,0.5,0.3,0.8,0.1
+,"Iowa","19","2022","2022",Suppressed,3200517,Suppressed,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2023","2023",Suppressed,3207004,Suppressed,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2024","2024",Suppressed,3241488,Suppressed,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2025 (provisional)","2025",Suppressed,3241488,Suppressed,Suppressed,Suppressed,Suppressed
+,"Iowa","19","2026 (provisional and partial)","2026",Suppressed,3241488,Suppressed,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2018","2018",13,2911505,0.4,0.2,0.8,0.1
+,"Kansas","20","2019","2019",13,2913314,0.4,0.2,0.8,0.1
+,"Kansas","20","2020","2020",11,2913805,0.4,0.2,0.7,0.1
+,"Kansas","20","2021","2021",Suppressed,2934582,Suppressed,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2022","2022",10,2937150,0.3,0.2,0.6,0.1
+,"Kansas","20","2023","2023",Suppressed,2940546,Suppressed,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2024","2024",Suppressed,2970606,Suppressed,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2025 (provisional)","2025",Suppressed,2970606,Suppressed,Suppressed,Suppressed,Suppressed
+,"Kansas","20","2026 (provisional and partial)","2026",Suppressed,2970606,Suppressed,Suppressed,Suppressed,Suppressed
+,"Kentucky","21","2018","2018",38,4468402,0.9,0.6,1.2,0.1
+,"Kentucky","21","2019","2019",32,4467673,0.7,0.5,1.0,0.1
+,"Kentucky","21","2020","2020",22,4477251,0.5,0.3,0.7,0.1
+,"Kentucky","21","2021","2021",18,4509394,0.4,0.2,0.6,0.1
+,"Kentucky","21","2022","2022",10,4512310,0.2,0.1,0.4,0.1
+,"Kentucky","21","2023","2023",14,4526154,0.3,0.2,0.5,0.1
+,"Kentucky","21","2024","2024",12,4588372,0.3,0.1,0.5,0.1
+,"Kentucky","21","2025 (provisional)","2025",14,4588372,0.3,0.2,0.5,0.1
+,"Kentucky","21","2026 (provisional and partial)","2026",Suppressed,4588372,Suppressed,Suppressed,Suppressed,Suppressed
+,"Louisiana","22","2018","2018",24,4659978,0.5,0.3,0.8,0.1
+,"Louisiana","22","2019","2019",37,4648794,0.8,0.6,1.1,0.1
+,"Louisiana","22","2020","2020",27,4645318,0.6,0.4,0.8,0.1
+,"Louisiana","22","2021","2021",35,4624047,0.8,0.5,1.1,0.1
+,"Louisiana","22","2022","2022",19,4590241,0.4,0.2,0.6,0.1
+,"Louisiana","22","2023","2023",24,4573749,0.5,0.3,0.8,0.1
+,"Louisiana","22","2024","2024",15,4597740,0.3,0.2,0.5,0.1
+,"Louisiana","22","2025 (provisional)","2025",10,4597740,0.2,0.1,0.4,0.1
+,"Louisiana","22","2026 (provisional and partial)","2026",Suppressed,4597740,Suppressed,Suppressed,Suppressed,Suppressed
+,"Maine","23","2018","2018",Suppressed,1338404,Suppressed,Suppressed,Suppressed,Suppressed
+,"Maine","23","2019","2019",Suppressed,1344212,Suppressed,Suppressed,Suppressed,Suppressed
+,"Maine","23","2020","2020",Suppressed,1350141,Suppressed,Suppressed,Suppressed,Suppressed
+,"Maine","23","2021","2021",Suppressed,1372247,Suppressed,Suppressed,Suppressed,Suppressed
+,"Maine","23","2022","2022",Suppressed,1385340,Suppressed,Suppressed,Suppressed,Suppressed
+,"Maine","23","2023","2023",Suppressed,1395722,Suppressed,Suppressed,Suppressed,Suppressed
+,"Maine","23","2024","2024",Suppressed,1405012,Suppressed,Suppressed,Suppressed,Suppressed
+,"Maine","23","2025 (provisional)","2025",Suppressed,1405012,Suppressed,Suppressed,Suppressed,Suppressed
+,"Maine","23","2026 (provisional and partial)","2026",0,1405012,0.0,0.0,0.0,0.0
+,"Maryland","24","2018","2018",16,6042718,0.3,0.2,0.4,0.1
+,"Maryland","24","2019","2019",20,6045680,0.3,0.2,0.5,0.1
+,"Maryland","24","2020","2020",16,6055802,0.3,0.2,0.4,0.1
+,"Maryland","24","2021","2021",20,6165129,0.3,0.2,0.5,0.1
+,"Maryland","24","2022","2022",15,6164660,0.2,0.1,0.4,0.1
+,"Maryland","24","2023","2023",Suppressed,6180253,Suppressed,Suppressed,Suppressed,Suppressed
+,"Maryland","24","2024","2024",11,6263220,0.2,0.1,0.3,0.1
+,"Maryland","24","2025 (provisional)","2025",16,6263220,0.3,0.1,0.4,0.1
+,"Maryland","24","2026 (provisional and partial)","2026",Suppressed,6263220,Suppressed,Suppressed,Suppressed,Suppressed
+,"Massachusetts","25","2018","2018",21,6902149,0.3,0.2,0.5,0.1
+,"Massachusetts","25","2019","2019",15,6892503,0.2,0.1,0.4,0.1
+,"Massachusetts","25","2020","2020",13,6893574,0.2,0.1,0.3,0.1
+,"Massachusetts","25","2021","2021",12,6984723,0.2,0.1,0.3,0.0
+,"Massachusetts","25","2022","2022",14,6981974,0.2,0.1,0.3,0.1
+,"Massachusetts","25","2023","2023",Suppressed,7001399,Suppressed,Suppressed,Suppressed,Suppressed
+,"Massachusetts","25","2024","2024",12,7136171,0.2,0.1,0.3,0.0
+,"Massachusetts","25","2025 (provisional)","2025",Suppressed,7136171,Suppressed,Suppressed,Suppressed,Suppressed
+,"Massachusetts","25","2026 (provisional and partial)","2026",0,7136171,0.0,0.0,0.0,0.0
+,"Michigan","26","2018","2018",35,9995915,0.4,0.2,0.5,0.1
+,"Michigan","26","2019","2019",29,9986857,0.3,0.2,0.4,0.1
+,"Michigan","26","2020","2020",30,9966555,0.3,0.2,0.4,0.1
+,"Michigan","26","2021","2021",20,10050811,0.2,0.1,0.3,0.0
+,"Michigan","26","2022","2022",18,10034113,0.2,0.1,0.3,0.0
+,"Michigan","26","2023","2023",16,10037261,0.2,0.1,0.3,0.0
+,"Michigan","26","2024","2024",15,10140459,0.1,0.1,0.2,0.0
+,"Michigan","26","2025 (provisional)","2025",22,10140459,0.2,0.1,0.3,0.0
+,"Michigan","26","2026 (provisional and partial)","2026",Suppressed,10140459,Suppressed,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2018","2018",13,5611179,0.2,0.1,0.4,0.1
+,"Minnesota","27","2019","2019",10,5639632,0.2,0.1,0.3,0.1
+,"Minnesota","27","2020","2020",12,5657342,0.2,0.1,0.4,0.1
+,"Minnesota","27","2021","2021",15,5707390,0.3,0.1,0.4,0.1
+,"Minnesota","27","2022","2022",Suppressed,5717184,Suppressed,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2023","2023",13,5737915,0.2,0.1,0.4,0.1
+,"Minnesota","27","2024","2024",Suppressed,5793151,Suppressed,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2025 (provisional)","2025",Suppressed,5793151,Suppressed,Suppressed,Suppressed,Suppressed
+,"Minnesota","27","2026 (provisional and partial)","2026",Suppressed,5793151,Suppressed,Suppressed,Suppressed,Suppressed
+,"Mississippi","28","2018","2018",24,2986530,0.8,0.5,1.2,0.2
+,"Mississippi","28","2019","2019",21,2976149,0.7,0.4,1.1,0.2
+,"Mississippi","28","2020","2020",10,2966786,0.3,0.2,0.6,0.1
+,"Mississippi","28","2021","2021",31,2949965,1.1,0.7,1.5,0.2
+,"Mississippi","28","2022","2022",Suppressed,2940057,Suppressed,Suppressed,Suppressed,Suppressed
+,"Mississippi","28","2023","2023",Suppressed,2939690,Suppressed,Suppressed,Suppressed,Suppressed
+,"Mississippi","28","2024","2024",10,2943045,0.3,0.2,0.6,0.1
+,"Mississippi","28","2025 (provisional)","2025",16,2943045,0.5,0.3,0.9,0.1
+,"Mississippi","28","2026 (provisional and partial)","2026",Suppressed,2943045,Suppressed,Suppressed,Suppressed,Suppressed
+,"Missouri","29","2018","2018",40,6126452,0.7,0.5,0.9,0.1
+,"Missouri","29","2019","2019",28,6137428,0.5,0.3,0.7,0.1
+,"Missouri","29","2020","2020",32,6151548,0.5,0.4,0.7,0.1
+,"Missouri","29","2021","2021",20,6168187,0.3,0.2,0.5,0.1
+,"Missouri","29","2022","2022",11,6177957,0.2,0.1,0.3,0.1
+,"Missouri","29","2023","2023",18,6196156,0.3,0.2,0.5,0.1
+,"Missouri","29","2024","2024",20,6245466,0.3,0.2,0.5,0.1
+,"Missouri","29","2025 (provisional)","2025",Suppressed,6245466,Suppressed,Suppressed,Suppressed,Suppressed
+,"Missouri","29","2026 (provisional and partial)","2026",Suppressed,6245466,Suppressed,Suppressed,Suppressed,Suppressed
+,"Montana","30","2018","2018",Suppressed,1062305,Suppressed,Suppressed,Suppressed,Suppressed
+,"Montana","30","2019","2019",Suppressed,1068778,Suppressed,Suppressed,Suppressed,Suppressed
+,"Montana","30","2020","2020",Suppressed,1080577,Suppressed,Suppressed,Suppressed,Suppressed
+,"Montana","30","2021","2021",Suppressed,1104271,Suppressed,Suppressed,Suppressed,Suppressed
+,"Montana","30","2022","2022",Suppressed,1122867,Suppressed,Suppressed,Suppressed,Suppressed
+,"Montana","30","2023","2023",Suppressed,1132812,Suppressed,Suppressed,Suppressed,Suppressed
+,"Montana","30","2024","2024",0,1137233,0.0,0.0,0.0,0.0
+,"Montana","30","2025 (provisional)","2025",0,1137233,0.0,0.0,0.0,0.0
+,"Montana","30","2026 (provisional and partial)","2026",0,1137233,0.0,0.0,0.0,0.0
+,"Nebraska","31","2018","2018",Suppressed,1929268,Suppressed,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2019","2019",12,1934408,0.6,0.3,1.1,0.2
+,"Nebraska","31","2020","2020",Suppressed,1937552,Suppressed,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2021","2021",Suppressed,1963692,Suppressed,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2022","2022",Suppressed,1967923,Suppressed,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2023","2023",Suppressed,1978379,Suppressed,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2024","2024",Suppressed,2005465,Suppressed,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2025 (provisional)","2025",Suppressed,2005465,Suppressed,Suppressed,Suppressed,Suppressed
+,"Nebraska","31","2026 (provisional and partial)","2026",0,2005465,0.0,0.0,0.0,0.0
+,"Nevada","32","2018","2018",Suppressed,3034392,Suppressed,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2019","2019",Suppressed,3080156,Suppressed,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2020","2020",Suppressed,3138259,Suppressed,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2021","2021",10,3143991,0.3,0.2,0.6,0.1
+,"Nevada","32","2022","2022",Suppressed,3177772,Suppressed,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2023","2023",Suppressed,3194176,Suppressed,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2024","2024",Suppressed,3267467,Suppressed,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2025 (provisional)","2025",Suppressed,3267467,Suppressed,Suppressed,Suppressed,Suppressed
+,"Nevada","32","2026 (provisional and partial)","2026",Suppressed,3267467,Suppressed,Suppressed,Suppressed,Suppressed
+,"New Hampshire","33","2018","2018",Suppressed,1356458,Suppressed,Suppressed,Suppressed,Suppressed
+,"New Hampshire","33","2019","2019",Suppressed,1359711,Suppressed,Suppressed,Suppressed,Suppressed
+,"New Hampshire","33","2020","2020",Suppressed,1366275,Suppressed,Suppressed,Suppressed,Suppressed
+,"New Hampshire","33","2021","2021",Suppressed,1388992,Suppressed,Suppressed,Suppressed,Suppressed
+,"New Hampshire","33","2022","2022",Suppressed,1395231,Suppressed,Suppressed,Suppressed,Suppressed
+,"New Hampshire","33","2023","2023",Suppressed,1402054,Suppressed,Suppressed,Suppressed,Suppressed
+,"New Hampshire","33","2024","2024",Suppressed,1409032,Suppressed,Suppressed,Suppressed,Suppressed
+,"New Hampshire","33","2025 (provisional)","2025",Suppressed,1409032,Suppressed,Suppressed,Suppressed,Suppressed
+,"New Hampshire","33","2026 (provisional and partial)","2026",Suppressed,1409032,Suppressed,Suppressed,Suppressed,Suppressed
+,"New Jersey","34","2018","2018",39,8908520,0.4,0.3,0.6,0.1
+,"New Jersey","34","2019","2019",31,8882190,0.3,0.2,0.5,0.1
+,"New Jersey","34","2020","2020",27,8882371,0.3,0.2,0.4,0.1
+,"New Jersey","34","2021","2021",31,9267130,0.3,0.2,0.5,0.1
+,"New Jersey","34","2022","2022",28,9261699,0.3,0.2,0.4,0.1
+,"New Jersey","34","2023","2023",16,9290841,0.2,0.1,0.3,0.0
+,"New Jersey","34","2024","2024",23,9500851,0.2,0.2,0.4,0.1
+,"New Jersey","34","2025 (provisional)","2025",26,9500851,0.3,0.2,0.4,0.1
+,"New Jersey","34","2026 (provisional and partial)","2026",Suppressed,9500851,Suppressed,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2018","2018",13,2095428,0.6,0.3,1.1,0.2
+,"New Mexico","35","2019","2019",Suppressed,2096829,Suppressed,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2020","2020",Suppressed,2106319,Suppressed,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2021","2021",17,2115877,0.8,0.5,1.3,0.2
+,"New Mexico","35","2022","2022",Suppressed,2113344,Suppressed,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2023","2023",Suppressed,2114371,Suppressed,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2024","2024",Suppressed,2130256,Suppressed,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2025 (provisional)","2025",Suppressed,2130256,Suppressed,Suppressed,Suppressed,Suppressed
+,"New Mexico","35","2026 (provisional and partial)","2026",0,2130256,0.0,0.0,0.0,0.0
+,"New York","36","2018","2018",66,19542209,0.3,0.3,0.4,0.0
+,"New York","36","2019","2019",74,19453561,0.4,0.3,0.5,0.0
+,"New York","36","2020","2020",38,19336776,0.2,0.1,0.3,0.0
+,"New York","36","2021","2021",55,19835913,0.3,0.2,0.4,0.0
+,"New York","36","2022","2022",56,19677151,0.3,0.2,0.4,0.0
+,"New York","36","2023","2023",38,19571216,0.2,0.1,0.3,0.0
+,"New York","36","2024","2024",45,19867248,0.2,0.2,0.3,0.0
+,"New York","36","2025 (provisional)","2025",35,19867248,0.2,0.1,0.2,0.0
+,"New York","36","2026 (provisional and partial)","2026",Suppressed,19867248,Suppressed,Suppressed,Suppressed,Suppressed
+,"North Carolina","37","2018","2018",31,10383620,0.3,0.2,0.4,0.1
+,"North Carolina","37","2019","2019",41,10488084,0.4,0.3,0.5,0.1
+,"North Carolina","37","2020","2020",37,10600823,0.3,0.2,0.5,0.1
+,"North Carolina","37","2021","2021",55,10551162,0.5,0.4,0.7,0.1
+,"North Carolina","37","2022","2022",35,10698973,0.3,0.2,0.5,0.1
+,"North Carolina","37","2023","2023",33,10835491,0.3,0.2,0.4,0.1
+,"North Carolina","37","2024","2024",22,11046024,0.2,0.1,0.3,0.0
+,"North Carolina","37","2025 (provisional)","2025",18,11046024,0.2,0.1,0.3,0.0
+,"North Carolina","37","2026 (provisional and partial)","2026",Suppressed,11046024,Suppressed,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2018","2018",Suppressed,760077,Suppressed,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2019","2019",Suppressed,762062,Suppressed,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2020","2020",Suppressed,765309,Suppressed,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2021","2021",Suppressed,774948,Suppressed,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2022","2022",Suppressed,779261,Suppressed,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2023","2023",Suppressed,783926,Suppressed,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2024","2024",Suppressed,796568,Suppressed,Suppressed,Suppressed,Suppressed
+,"North Dakota","38","2025 (provisional)","2025",0,796568,0.0,0.0,0.0,0.0
+,"North Dakota","38","2026 (provisional and partial)","2026",Suppressed,796568,Suppressed,Suppressed,Suppressed,Suppressed
+,"Ohio","39","2018","2018",44,11689442,0.4,0.3,0.5,0.1
+,"Ohio","39","2019","2019",53,11689100,0.5,0.3,0.6,0.1
+,"Ohio","39","2020","2020",37,11693217,0.3,0.2,0.4,0.1
+,"Ohio","39","2021","2021",45,11780017,0.4,0.3,0.5,0.1
+,"Ohio","39","2022","2022",35,11756058,0.3,0.2,0.4,0.1
+,"Ohio","39","2023","2023",25,11785935,0.2,0.1,0.3,0.0
+,"Ohio","39","2024","2024",26,11883304,0.2,0.1,0.3,0.0
+,"Ohio","39","2025 (provisional)","2025",22,11883304,0.2,0.1,0.3,0.0
+,"Ohio","39","2026 (provisional and partial)","2026",Suppressed,11883304,Suppressed,Suppressed,Suppressed,Suppressed
+,"Oklahoma","40","2018","2018",22,3943079,0.6,0.3,0.8,0.1
+,"Oklahoma","40","2019","2019",15,3956971,0.4,0.2,0.6,0.1
+,"Oklahoma","40","2020","2020",10,3980783,0.3,0.1,0.5,0.1
+,"Oklahoma","40","2021","2021",24,3986639,0.6,0.4,0.9,0.1
+,"Oklahoma","40","2022","2022",16,4019800,0.4,0.2,0.6,0.1
+,"Oklahoma","40","2023","2023",11,4053824,0.3,0.1,0.5,0.1
+,"Oklahoma","40","2024","2024",14,4095393,0.3,0.2,0.6,0.1
+,"Oklahoma","40","2025 (provisional)","2025",11,4095393,0.3,0.1,0.5,0.1
+,"Oklahoma","40","2026 (provisional and partial)","2026",Suppressed,4095393,Suppressed,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2018","2018",Suppressed,4190713,Suppressed,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2019","2019",Suppressed,4217737,Suppressed,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2020","2020",13,4241507,0.3,0.2,0.5,0.1
+,"Oregon","41","2021","2021",10,4246155,0.2,0.1,0.4,0.1
+,"Oregon","41","2022","2022",Suppressed,4240137,Suppressed,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2023","2023",Suppressed,4233358,Suppressed,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2024","2024",10,4272371,0.2,0.1,0.4,0.1
+,"Oregon","41","2025 (provisional)","2025",Suppressed,4272371,Suppressed,Suppressed,Suppressed,Suppressed
+,"Oregon","41","2026 (provisional and partial)","2026",Suppressed,4272371,Suppressed,Suppressed,Suppressed,Suppressed
+,"Pennsylvania","42","2018","2018",40,12807060,0.3,0.2,0.4,0.0
+,"Pennsylvania","42","2019","2019",51,12801989,0.4,0.3,0.5,0.1
+,"Pennsylvania","42","2020","2020",16,12783254,0.1,0.1,0.2,0.0
+,"Pennsylvania","42","2021","2021",29,12964056,0.2,0.1,0.3,0.0
+,"Pennsylvania","42","2022","2022",28,12972008,0.2,0.1,0.3,0.0
+,"Pennsylvania","42","2023","2023",22,12961683,0.2,0.1,0.3,0.0
+,"Pennsylvania","42","2024","2024",12,13078751,0.1,0.0,0.2,0.0
+,"Pennsylvania","42","2025 (provisional)","2025",21,13078751,0.2,0.1,0.2,0.0
+,"Pennsylvania","42","2026 (provisional and partial)","2026",Suppressed,13078751,Suppressed,Suppressed,Suppressed,Suppressed
+,"Rhode Island","44","2018","2018",Suppressed,1057315,Suppressed,Suppressed,Suppressed,Suppressed
+,"Rhode Island","44","2019","2019",Suppressed,1059361,Suppressed,Suppressed,Suppressed,Suppressed
+,"Rhode Island","44","2020","2020",Suppressed,1057125,Suppressed,Suppressed,Suppressed,Suppressed
+,"Rhode Island","44","2021","2021",Suppressed,1095610,Suppressed,Suppressed,Suppressed,Suppressed
+,"Rhode Island","44","2022","2022",Suppressed,1093734,Suppressed,Suppressed,Suppressed,Suppressed
+,"Rhode Island","44","2023","2023",Suppressed,1095962,Suppressed,Suppressed,Suppressed,Suppressed
+,"Rhode Island","44","2024","2024",Suppressed,1112308,Suppressed,Suppressed,Suppressed,Suppressed
+,"Rhode Island","44","2025 (provisional)","2025",0,1112308,0.0,0.0,0.0,0.0
+,"Rhode Island","44","2026 (provisional and partial)","2026",0,1112308,0.0,0.0,0.0,0.0
+,"South Carolina","45","2018","2018",23,5084127,0.5,0.3,0.7,0.1
+,"South Carolina","45","2019","2019",31,5148714,0.6,0.4,0.9,0.1
+,"South Carolina","45","2020","2020",18,5218040,0.3,0.2,0.5,0.1
+,"South Carolina","45","2021","2021",26,5190705,0.5,0.3,0.7,0.1
+,"South Carolina","45","2022","2022",18,5282634,0.3,0.2,0.5,0.1
+,"South Carolina","45","2023","2023",14,5373555,0.3,0.1,0.4,0.1
+,"South Carolina","45","2024","2024",16,5478831,0.3,0.2,0.5,0.1
+,"South Carolina","45","2025 (provisional)","2025",16,5478831,0.3,0.2,0.5,0.1
+,"South Carolina","45","2026 (provisional and partial)","2026",Suppressed,5478831,Suppressed,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2018","2018",Suppressed,882235,Suppressed,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2019","2019",Suppressed,884659,Suppressed,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2020","2020",Suppressed,892717,Suppressed,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2021","2021",Suppressed,895376,Suppressed,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2022","2022",Suppressed,909824,Suppressed,Suppressed,Suppressed,Suppressed
+,"South Dakota","46","2023","2023",0,919318,0.0,0.0,0.0,0.0
+,"South Dakota","46","2024","2024",0,924669,0.0,0.0,0.0,0.0
+,"South Dakota","46","2025 (provisional)","2025",0,924669,0.0,0.0,0.0,0.0
+,"South Dakota","46","2026 (provisional and partial)","2026",0,924669,0.0,0.0,0.0,0.0
+,"Tennessee","47","2018","2018",34,6770010,0.5,0.3,0.7,0.1
+,"Tennessee","47","2019","2019",29,6829174,0.4,0.3,0.6,0.1
+,"Tennessee","47","2020","2020",41,6886834,0.6,0.4,0.8,0.1
+,"Tennessee","47","2021","2021",51,6975218,0.7,0.5,1.0,0.1
+,"Tennessee","47","2022","2022",33,7051339,0.5,0.3,0.7,0.1
+,"Tennessee","47","2023","2023",26,7126489,0.4,0.2,0.5,0.1
+,"Tennessee","47","2024","2024",21,7227750,0.3,0.2,0.4,0.1
+,"Tennessee","47","2025 (provisional)","2025",17,7227750,0.2,0.1,0.4,0.1
+,"Tennessee","47","2026 (provisional and partial)","2026",Suppressed,7227750,Suppressed,Suppressed,Suppressed,Suppressed
+,"Texas","48","2018","2018",118,28701845,0.4,0.3,0.5,0.0
+,"Texas","48","2019","2019",111,28995881,0.4,0.3,0.5,0.0
+,"Texas","48","2020","2020",121,29360759,0.4,0.3,0.5,0.0
+,"Texas","48","2021","2021",167,29527941,0.6,0.5,0.7,0.0
+,"Texas","48","2022","2022",113,30029572,0.4,0.3,0.4,0.0
+,"Texas","48","2023","2023",95,30503301,0.3,0.3,0.4,0.0
+,"Texas","48","2024","2024",84,31290831,0.3,0.2,0.3,0.0
+,"Texas","48","2025 (provisional)","2025",69,31290831,0.2,0.2,0.3,0.0
+,"Texas","48","2026 (provisional and partial)","2026",20,31290831,0.1,0.0,0.1,0.0
+,"Utah","49","2018","2018",Suppressed,3161105,Suppressed,Suppressed,Suppressed,Suppressed
+,"Utah","49","2019","2019",14,3205958,0.4,0.2,0.7,0.1
+,"Utah","49","2020","2020",Suppressed,3249879,Suppressed,Suppressed,Suppressed,Suppressed
+,"Utah","49","2021","2021",13,3337975,0.4,0.2,0.7,0.1
+,"Utah","49","2022","2022",Suppressed,3380800,Suppressed,Suppressed,Suppressed,Suppressed
+,"Utah","49","2023","2023",Suppressed,3417734,Suppressed,Suppressed,Suppressed,Suppressed
+,"Utah","49","2024","2024",Suppressed,3503613,Suppressed,Suppressed,Suppressed,Suppressed
+,"Utah","49","2025 (provisional)","2025",11,3503613,0.3,0.2,0.6,0.1
+,"Utah","49","2026 (provisional and partial)","2026",Suppressed,3503613,Suppressed,Suppressed,Suppressed,Suppressed
+,"Vermont","50","2018","2018",0,626299,0.0,0.0,0.0,0.0
+,"Vermont","50","2019","2019",Suppressed,623989,Suppressed,Suppressed,Suppressed,Suppressed
+,"Vermont","50","2020","2020",0,623347,0.0,0.0,0.0,0.0
+,"Vermont","50","2021","2021",0,645570,0.0,0.0,0.0,0.0
+,"Vermont","50","2022","2022",0,647064,0.0,0.0,0.0,0.0
+,"Vermont","50","2023","2023",0,647464,0.0,0.0,0.0,0.0
+,"Vermont","50","2024","2024",0,648493,0.0,0.0,0.0,0.0
+,"Vermont","50","2025 (provisional)","2025",Suppressed,648493,Suppressed,Suppressed,Suppressed,Suppressed
+,"Vermont","50","2026 (provisional and partial)","2026",0,648493,0.0,0.0,0.0,0.0
+,"Virginia","51","2018","2018",30,8517685,0.4,0.2,0.5,0.1
+,"Virginia","51","2019","2019",37,8535519,0.4,0.3,0.6,0.1
+,"Virginia","51","2020","2020",28,8590563,0.3,0.2,0.5,0.1
+,"Virginia","51","2021","2021",49,8642274,0.6,0.4,0.7,0.1
+,"Virginia","51","2022","2022",45,8683619,0.5,0.4,0.7,0.1
+,"Virginia","51","2023","2023",19,8715698,0.2,0.1,0.3,0.1
+,"Virginia","51","2024","2024",15,8811195,0.2,0.1,0.3,0.0
+,"Virginia","51","2025 (provisional)","2025",30,8811195,0.3,0.2,0.5,0.1
+,"Virginia","51","2026 (provisional and partial)","2026",Suppressed,8811195,Suppressed,Suppressed,Suppressed,Suppressed
+,"Washington","53","2018","2018",22,7535591,0.3,0.2,0.4,0.1
+,"Washington","53","2019","2019",35,7614893,0.5,0.3,0.6,0.1
+,"Washington","53","2020","2020",16,7693612,0.2,0.1,0.3,0.1
+,"Washington","53","2021","2021",17,7738692,0.2,0.1,0.4,0.1
+,"Washington","53","2022","2022",Suppressed,7785786,Suppressed,Suppressed,Suppressed,Suppressed
+,"Washington","53","2023","2023",Suppressed,7812880,Suppressed,Suppressed,Suppressed,Suppressed
+,"Washington","53","2024","2024",16,7958180,0.2,0.1,0.3,0.1
+,"Washington","53","2025 (provisional)","2025",10,7958180,0.1,0.1,0.2,0.0
+,"Washington","53","2026 (provisional and partial)","2026",Suppressed,7958180,Suppressed,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2018","2018",Suppressed,1805832,Suppressed,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2019","2019",Suppressed,1792147,Suppressed,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2020","2020",Suppressed,1784787,Suppressed,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2021","2021",Suppressed,1782959,Suppressed,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2022","2022",Suppressed,1775156,Suppressed,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2023","2023",Suppressed,1770071,Suppressed,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2024","2024",Suppressed,1769979,Suppressed,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2025 (provisional)","2025",Suppressed,1769979,Suppressed,Suppressed,Suppressed,Suppressed
+,"West Virginia","54","2026 (provisional and partial)","2026",Suppressed,1769979,Suppressed,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2018","2018",Suppressed,5813568,Suppressed,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2019","2019",17,5822434,0.3,0.2,0.5,0.1
+,"Wisconsin","55","2020","2020",Suppressed,5832655,Suppressed,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2021","2021",12,5895908,0.2,0.1,0.4,0.1
+,"Wisconsin","55","2022","2022",12,5892539,0.2,0.1,0.4,0.1
+,"Wisconsin","55","2023","2023",11,5910955,0.2,0.1,0.3,0.1
+,"Wisconsin","55","2024","2024",Suppressed,5960975,Suppressed,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2025 (provisional)","2025",Suppressed,5960975,Suppressed,Suppressed,Suppressed,Suppressed
+,"Wisconsin","55","2026 (provisional and partial)","2026",Suppressed,5960975,Suppressed,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2018","2018",Suppressed,577737,Suppressed,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2019","2019",Suppressed,578759,Suppressed,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2020","2020",Suppressed,582328,Suppressed,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2021","2021",Suppressed,578803,Suppressed,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2022","2022",Suppressed,581381,Suppressed,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2023","2023",Suppressed,584057,Suppressed,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2024","2024",Suppressed,587618,Suppressed,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2025 (provisional)","2025",Suppressed,587618,Suppressed,Suppressed,Suppressed,Suppressed
+,"Wyoming","56","2026 (provisional and partial)","2026",0,587618,0.0,0.0,0.0,0.0
+"---"
+"Dataset: Provisional Mortality Statistics, 2018 through Last Week"
+"Query Parameters:"
+"MCD - ICD-10 Codes: A34 (Obstetrical tetanus); O00-O08 (Pregnancy with abortive outcome); O10-O16 (Oedema, proteinuria and"
+"hypertensive disorders in pregnancy, childbirth and the puerperium); O20-O29 (Other maternal disorders predominantly related to"
+"pregnancy); O30-O48 (Maternal care related to the fetus and amniotic cavity and possible delivery problems); O60-O75"
+"(Complications of labour and delivery); O85-O92 (Complications predominantly related to the puerperium); O95 (Obstetric death of"
+"unspecified cause); O98.0 (Tuberculosis complicating pregnancy, childbirth and the puerperium); O98.1 (Syphilis complicating"
+"pregnancy, childbirth and the puerperium); O98.2 (Gonorrhoea complicating pregnancy, childbirth and the puerperium); O98.3"
+"(Other infections with a predominantly sexual mode of transmission complicating pregnancy, childbirth and the puerperium); O98.4"
+"(Viral hepatitis complicating pregnancy, childbirth and the puerperium); O98.5 (Other viral diseases complicating pregnancy,"
+"childbirth and the puerperium); O98.6 (Protozoal diseases complicating pregnancy, childbirth and the puerperium); O98.7 (Human"
+"immunodeficiency [HIV] disease complicating pregnancy, childbirth and the puerperium); O98.8 (Other maternal infectious and"
+"parasitic diseases complicating pregnancy, childbirth and the puerperium); O98.9 (Unspecified maternal infectious or parasitic"
+"disease complicating pregnancy, childbirth and the puerperium); O99.0 (Anaemia complicating pregnancy, childbirth and the"
+"puerperium); O99.1 (Other diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism"
+"complicating pregnancy, childbirth and the puerperium); O99.2 (Endocrine, nutritional and metabolic diseases complicating"
+"pregnancy, childbirth and the puerperium); O99.3 (Mental disorders and diseases of the nervous system complicating pregnancy,"
+"childbirth and the puerperium); O99.4 (Diseases of the circulatory system complicating pregnancy, childbirth and the"
+"puerperium); O99.5 (Diseases of the respiratory system complicating pregnancy, childbirth and the puerperium); O99.6 (Diseases"
+"of the digestive system complicating pregnancy, childbirth and the puerperium); O99.7 (Diseases of the skin and subcutaneous"
+"tissue complicating pregnancy, childbirth and the puerperium); O99.8 (Other specified diseases and conditions complicating"
+"pregnancy, childbirth and the puerperium)"
+"Group By: Residence State; Year"
+"Show Totals: Disabled"
+"Show Zero Values: True"
+"Show Suppressed: True"
+"Calculate Rates Per: 100,000"
+"Rate Options: Default intercensal populations for years 2001-2009 (except Infant Age Groups)"
+"---"
+"Help: See http://wonder.cdc.gov/wonder/help/mcd-provisional.html for more information."
+"---"
+"Query Date: Apr 13, 2026 7:14:58 PM"
+"---"
+"Suggested Citation: Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics"
+"System, Provisional Mortality on CDC WONDER Online Database. Data are from the final Multiple Cause of Death Files, 2018-2024,"
+"and from provisional data for years 2025 and later, as compiled from data provided by the 57 vital statistics jurisdictions"
+"through the Vital Statistics Cooperative Program. Accessed at http://wonder.cdc.gov/mcd-icd10-provisional.html on Apr 13, 2026"
+"7:14:58 PM"
+"---"
+Messages:
+"1. Totals are not available for these results due to suppression constraints. More Information:"
+"http://wonder.cdc.gov/wonder/help/faq.html#Privacy."
+"---"
+Caveats:
+"1. Data are Suppressed when the data meet the criteria for confidentiality constraints. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Assurance of Confidentiality."
+"2. The method used to calculate 95% confidence intervals is documented here: More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Confidence-Intervals."
+"3. The method used to calculate standard errors is documented here: More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Standard-Errors."
+"4. The population estimates for years 2022 - 2026 are from separate series of estimates based on the Modified Blended Base"
+"produced by the US Census Bureau in lieu of the April 1, 2020 decennial population count. The Modified Blended Base consists of"
+"the blend of Vintage 2020 postcensal population estimates for April 1, 2020, 2020 Demographic Analysis Estimates, and 2020"
+"Census data from the internal Census Edited File (CEF). Each subsequent series of estimates adjusts the methodology. The"
+"population figures for years 2024 and later are single-race estimates of the July 1 resident population, from the Vintage 2024"
+"postcensal series released by the Census Bureau on June 26, 2025. The population figures for year 2023 are single-race estimates"
+"of the July 1 resident population, from the Vintage 2023 postcensal series released by the Census Bureau on June 27, 2024. The"
+"population figures for year 2022 are single-race estimates of the July 1 resident population, from the Vintage 2022 postcensal"
+"series released by the Census Bureau on June 22, 2023. The population figures for year 2021 are single-race estimates of the"
+"July 1 resident population, based on the Blended Base produced by the US Census Bureau in lieu of the April 1, 2020 decennial"
+"population count, from the Vintage 2021 postcensal series released by the Census Bureau on June 30, 2022. The population figures"
+"for year 2020 are single-race estimates of the July 1 resident population, from the Vintage 2020 postcensal series based on"
+"April 2010 Census, released by the Census Bureau on July 27, 2021. The population figures for year 2019 are single-race"
+"estimates of the July 1 resident population, from the Vintage 2019 postcensal series based on April 2010 Census, released by the"
+"Census Bureau on June 25, 2020. The population figures for year 2018 are single-race estimates of the July 1 resident"
+"population, from the Vintage 2018 postcensal series based on April 2010 Census, released by the Census Bureau on June 20, 2019."
+"More information: http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Population Data."
+"5. The population figures used in the calculation of death rates for the age group 'under 1 year' are the estimates of the"
+"resident population that is under one year of age. More information: http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Age"
+"Group."
+"6. Connecticut population estimates for 2022 and later years are reported for 9 planning regions as county equivalent areas,"
+"instead of the former 8 legacy counties in the Vintage 2022 postcensal series released by the Census Bureau on June 22, 2023,"
+"and in the Vintage 2023 postcensal series released by the Census Bureau on June 27, 2024. Populations estimates for the former"
+"counties are not available for 2022 and later years. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#Connecticut-2022."
+"7. After the creation of the final 2023 dataset, North Carolina updated the cause of death information for over 900 death"
+"certificates to include a cause of death code indicating drug overdose (ICD-10 underlying cause-of-death codes: X40-X44,"
+"X60-X64, X85, and Y10-Y14). Jurisdictions can continue to update death certificates after the closing of the mortality file. As"
+"a result, users should consider that the actual death count for drug overdose deaths for North Carolina in 2023 is over 4,400"
+"deaths, with a crude rate of approximately 41.0 per 100,000 population, and an age-adjusted rate of approximately 42.1 per"
+"100,000 population. These deaths will not be updated on the final mortality datasets."
+"8. Changes to cause of death classification affect reporting trends. More information:"
+"http://wonder.cdc.gov/wonder/help/mcd-provisional.html#ICD-10 Changes."
+"9. Deaths occurring through March 28, 2026 as of April 05, 2026."
